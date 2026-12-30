@@ -5,15 +5,15 @@
 
 ## מה יש כאן
 
-- **Releases בלבד**: קובצי התקנה (`.exe`) ומטא-נתונים של electron-updater (`latest.yml`, `beta.yml`).
+- **Releases בלבד**: קובצי התקנה (`.exe`) ומטא-נתונים של electron-updater (`latest.yml`).
 - **אין כאן קוד מקור.** הקוד של TAAS נמצא במאגר פרטי.
 
 ## איך מגיעות לכאן גרסאות
 
 רק תגיות בשם `kiosk-v*` במאגר הפרטי `taas` מפרסמות לכאן, דרך GitHub Actions:
 
-- `kiosk-v1.2.3` → ערוץ **stable** (`latest.yml`)
-- `kiosk-v1.2.3-beta.1` → ערוץ **beta** (`beta.yml`)
+- `kiosk-v1.2.3` → release רגיל, לכל העמדות
+- `kiosk-v1.2.3-beta.1` → pre-release, לעמדות בערוץ beta בלבד
 
 ## איך עמדה בוחרת ערוץ
 
